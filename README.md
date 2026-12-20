@@ -1,0 +1,2 @@
+# quickchess
+Chess analytics tool
